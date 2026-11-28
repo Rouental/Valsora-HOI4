@@ -10,6 +10,16 @@ states and countries came next.
 
 ## Newest first
 
+- 2026-11-28: the author's list for spare capacity ("Bring the mod up to date and start every session ready to work.
+  Trim the notes, and make a proposal for the updated strategic regions. Draft some proposals for the Rouental
+  placeholders, but don't do anything with them yet"). Up to 1.19.4: waiting, `Rouental/HOI4-Files` still holds
+  1.19.3. Sessions start ready: a personal cloud environment "Valsora" (Valsora-HOI4 and HOI4-Files) whose setup script
+  installs the packages, builds the mod (4 1/2 minutes from a fresh clone, the zip byte-identical) and links the Deco
+  UI's references. The notes trimmed: `CLAUDE.md` 45 KB to 34 KB and `deco_ui/CLAUDE.md` 126 KB to 103 KB, the dated
+  history moved word for word to the end of this file and of `deco_ui/docs/VERSIONS.md`. The land regions' proposal:
+  `land_regions.py --keep ROU --proposal dist/region_proposal` (new options): 133 regions round Rouental's 29 kept ones,
+  85 unchanged, 243 states moving, 130 keeping their names, 3 new, 5 names going; mixed regions 54 to 50, the largest
+  59,191 px to 45,790. Not applied. Rouental's placeholders: `docs/ROUENTAL_PLACEHOLDERS.md`, proposals only.
 - 2026-11-02: the author's error.log and notes. The log's new lines are mostly the game's: it updated itself to 1.19.4
   ("War Effort", late October), whose code looks for elements the interface's screens (made from 1.19.3's) don't have;
   they wait for 1.19.4's files. One is ours: South Yucanoa's tag SOU is one of the game's tag aliases ("alias is
@@ -685,3 +695,90 @@ removed at the author's request ("it wasn't great"); they may come back to it. I
 in git history (commit d2d6cd8, `scripts/cartographic.py`). It used
 `GRADIENT_BORDERS_THICKNESS_COUNTRY_LOW/HIGH` = 2000 for solid country fill, a flat
 `world_normal.bmp`, a khaki land colormap and a grey-blue sea with a 15° graticule.
+
+## Moved from `CLAUDE.md` on 2026-11-28 (word for word)
+
+Its "Current state" section as it stood:
+
+Where things stand; the history, date by date, is `docs/HISTORY.md` (add each day's entry at its top).
+
+- **The build** (2026-10-29): 21,302 provinces (the author's new rivers and Arovannea's Gazetteer ones on province borders, 2026-10-29), 62,820 province borders
+  (HOI4 draws 65,536: 2,716 free, `docs/BORDER_LIMIT.md`), 3,362 states (Zwintern's four drawn ones since 2026-10-22, Arovannea's 87 since 2026-10-23, the Cultists' path and Meddacah's three since 2026-10-29) (Rouental's its fiefs since 2026-10-20, Aurifort cut out on 2026-10-21, the author's 13 groups the same day; 31 impassable, without supply hubs or troops: Arovannea's ten, marked on its page, and Usnistan's deserts and the
+  Cultists' striped jungle (one state round their path since 2026-10-29), the
+  author's areas layer, `scripts/areas.py`; one province each, as the base game's great deserts; their land and the yellow areas desert terrain, cut coarse), 206 strategic
+  regions (164 land: 137 made from the nations on 2026-10-16, `land_regions.py`, not redone for the borders since, and
+  Rouental's 27 governorate regions, 2026-10-21, `governorates.py`; 42 sea);
+  419 strait crossings (none between the Illiriciums or to North Pollana); Belekria 1, 4, 5, 6 and 15 coarse as
+  tundra; Sminishia's claims on West Sminishia's land (`nations.CLAIMS`); the land regions named (the drafts, 2026-10-20; the governorates the author's, 2026-10-21); 221 countries
+  in the mod, 161 of them on the map (2026-10-19: Krionik's realms, Sangrád (Visokagorod since 2026-10-20) and its ports
+  releasable; Xugang Terreich's puppet; the Sisterhood removed 2026-10-20: `docs/NATIONS.md`), 105 of those with a flag of their own (56 fly a stripe in their map colour); the
+  states of 64 are drawn lines (`gazetteer.finals`, 2026-10-29: Meddacah; 2026-10-23: Zwintern and Arovannea from the Gazetteer; 61 on 2026-10-19; 49 on 2026-10-18; 39 until 2026-10-17's map: Belekria, Krionik, Terreich,
+  Gorbastan, Zukchiva, Sennheiser, Sminishia, West Sminishia and Hollier joined; Ungar's six from the Gazetteer on
+  2026-10-18). The four great powers, one per
+  ideology but Theocratic (author, 2026-10-17): Krionik (Monarchist), Kampf (Authoritarian), Sarkis (Communist),
+  Fraxhemark (Democratic); great in name for now (their industry is as drawn). Two starts, both on 1 January 2036. The Deco UI is v0.12.5 (`deco_ui/docs/VERSIONS.md`). Rouental's rivers run along its borders (97 % of their pixels, 2026-10-20: `river_borders.py`; map-wide 93 %, the other nations' stretches listed in `docs/MAP_PIPELINE.md`). The Royal Host forms on the first day (`on_startup`); every country has the game's Army HQ template. The Gazetteer shows players a quick-start guide the first time they unlock a nation, a state size guide (Cardonia's states the usual size, author 2026-10-18) before the province one, a button to hide suggestions, what each base-game trait does, and (2026-10-18, night) the neighbours' terrain; (2026-10-22) impassable states, impassable borders between provinces
+  (`map/adjacencies.csv`, `gazetteer.borders`) and taking a releasable's states away by clicking them.
+  Rouental has test decisions for every kind of event, a test superevent and one that sets off many alerts at once
+  (`test_events.py`).
+  **The Gazetteer's facts are in the mod** (the author's export of 2026-10-29, 33 nations, Arovannea's since 2026-10-23 ("okay to change now": its 87 drawn states on the map; its map facts since 2026-10-29, re-keyed after its provinces were cut along its rivers, `river_borders.py --rekey`), Rouental's 92 cities and every fief's population, `source/gazetteer/`;
+  the 15 suggestions of 2026-10-18's put on the map by `apply_suggestions.py`), after the blank slate of 2026-10-16. `gazetteer_fetch.py` reads the site directly once the author adds a read-only service
+  account's key as the secret `GAZETTEER_SERVICE_ACCOUNT` (`docs/GAZETTEER_INTERNALS.md`); until then their saved file. The Gazetteer offers the base game's traits for every leader and takes requests for new ones,
+  and has political advisors and companies (arms makers and industrial concerns of the base game's kinds, with logos;
+  requests for new kinds); since 2026-10-15 (later) it shows what the game already has, editable (the author's own
+  characters with their stats; Rouental's 13 releasables, its civil war's 7 risers and Belekria's Tethia), commanders'
+  skill and stats, and cities' size apart from their victory points (now labelled by importance). The test version with 1.5 times larger flags is built beside the mod by
+  `sh scripts/build_flags15.sh` and sent as its own zip (`docs/HD_FLAGS_TEST.md`), not put into the mod.
+- **Tonight's tools and pages** (2026-10-17, the second night; `docs/WORKFLOW.md`): a map update is now `pdn_check.py`,
+  `pdn_diff.py`, `pdn_tools.py owners`, `regroup_states.py --recut`; the Gazetteer has a province size guide; the
+  Valsora Atlas (the build in a browser, a private Artifact: `docs/ATLAS.md`). Proposals made the same night, not in
+  the mod: the tech tree's full mockup (`docs/tech_tree_mockup/`), a world map poster (`dist/posters/`), the Deco UI's
+  next screens (`deco_ui/art/proposals/next_screens/`).
+- **Seen in game last** (2026-10-22): the governorates and the three powers, bare bones ("Looks great so far"): the
+  Open button's text barely readable on its gold, the map clicked only at the seals ("I can't click on Rivage d'argent
+  anywhere but the badge"), the marker out of place, the zone's text cut: all changed the same day, with the Terres
+  Séparées' peoples (`rouental_realm.STATE_PEOPLES`), not yet seen. Before that (2026-10-21, later): v0.12.2 and the build of 2026-10-21, later (the author's notes and
+  screenshots): the governorate line works, the Royal Host Elite, the Army HQ cards work; the commander pickers' foot
+  buttons cut off, the load window's Back and Load run together, the declare war window's emblem wanted as the battle
+  screen's swords, two of Earth's flags in error.log: all changed in v0.12.3 and the build of 2026-10-21, later still,
+  not yet seen. Before that (2026-10-21): v0.12.1 (the author's screenshots): the Army HQ card's gilt broken (and "weird
+  sloppy lines and missing pieces of the design" in much else of late), the Royal Host below Elite, the diplomacy tab's
+  focus icons past their octagon: all changed in v0.12.2 and the build of 2026-10-21, later, not yet seen. Before that
+  (2026-10-20): v0.12 (the author's screenshots): the faction logo off centre (top bar and faction screen), a line's remains above the diplomacy portrait, the faction goals without a solid ground, the state panel's icons off centre, the division list's corner past the chamfer, the insignias missing from the picker, the railway icon, the loading diamond, the Royal Host still short of experience, the Army HQ designer that would not save, the rivers through Rouental's provinces, Mekele's cut: all changed in v0.12.1 and the map 10-20-2, not yet seen. Before that (2026-10-19, evening): v0.11.2, the author's notes held until their go-ahead ("do not fix these or
+  anything else I send until I give you the go-ahead"): `deco_ui/docs/VERSIONS.md`, "Held". Before that (2026-10-19, later): v0.11.1: the loading bar's diamond half cut off, the diplomacy portrait unchanged and a cut-off bar over its actions, the icons not yet in (approved then): all changed in v0.11.2, with the notes held from v0.11 (the decision plates, the resource counts, the decisions' icons); the faction screen's "odd appearance" asked about; the theocracy token warning explained, not changed. Before that (2026-10-19): v0.11: the music player and its controller, the trade rows' specks and the production lines without boxes, fixed in v0.11.1 (not yet seen); the faction screen, the diplomacy portrait, the decision plates a little high, the production screen's resource counts and the decisions' icons noted, waiting ("Do not act on the following yet"). Before that (2026-10-18, night): v0.10.4 (the factories' colours, the decision plates a pixel low, the logistics numbers crowded, the music button, the diplomacy and intel tabs, the panels' drafts, the decisions tab, the focus filters' icons: all changed in v0.11, not yet seen). Before that (2026-10-18, later) the Deco UI v0.10.2: the decision counts still round dots in the
+  shoulders, not the shoulder-shaped plates the author had outlined: plates in v0.10.3, not yet seen. Before that
+  (2026-10-18) v0.10.1 (the author's screenshots and a mockup of the medallion):
+  the Release Nation window's list over its checkboxes, eight faction flags a row with room for more, the events'
+  corner brackets ("you have a lot of trouble with this particular decorative element"), the factories' order, the
+  state panel's corner under the flag, the experience badges off centre, the medallion's name 1 px left: all changed
+  in v0.10.2, not yet seen. Before that (2026-10-17) v0.10's findings, fixed in v0.10.1. Older findings, all fixed since: `deco_ui/docs/VERSIONS.md`. Not seen yet besides: the two starts, Vilna and Placeholdgrad. The Deco UI's checklist for the author is in `deco_ui/valsora_deco_ui/README.txt` (Things to check) and `deco_ui/CLAUDE.md` (section 10).
+- **Waiting on the author:** (`dist/open_questions.md`, 2026-11-02; keep it in step) everything they had
+  answered or held is in the mod (2026-10-20, their go-ahead; 2026-10-21, the governorates' names, the generic
+  advisors, the Kufi in gold, HMMLA's Royal Fiefs, Rouental's groups, Montvallée, Rêverie, the Royal Host, Kalaistan).
+  New (2026-10-29): the Cultists' path's terrain (plains as drawn, or jungle), their 26 and Meddacah's 3 states to name;
+  Arovannea's four walls lost in its river cuts (for its page), its pink colour (the page's). New (2026-11-02): the game's
+  1.19.4 files into `Rouental/HOI4-Files` (the interface to make again); Arovannea's four traits and two spirits in the
+  game (Claude's readings of their effects and of whose each trait is; Disjointed Democratic Coalition no one's yet),
+  its sub-ideology and kind of company still requests; the Deco UI v0.12.5's list of releasables.
+  The three estates in game, bare bones, in place of the three powers (2026-10-23, not yet seen: `docs/CONTENT.md`,
+  Rouental; `docs/ROUENTAL_ESTATES.md`, the mockup `deco_ui/art/proposals/three_estates/`: its placeholders, the Third
+  Estate's champion); the governorates' window in game, bare bones (2026-10-21, night, seen 2026-10-22: what to
+  see in game in `docs/CONTENT.md`, Rouental; the zones' effects and the decisions still placeholders); Guedelon's
+  ruler's name ("The Council of Six" on its page, the portrait the Conseil des Sept's, 2026-10-22); the Vale of Reibonne's region left with Guedelon and Brillagne apart; whether the groups stay (the way back:
+  `work/pre_groups_1021/`, or the commit before them). Open: the strait crossings to add from the red ones
+  (`dist/straits_map_red.png`); the old upload's tundra, jungle and desert marks ("I'll add those back in later");
+  flags for Belekria's eight republics and state names (later, the author's); the region names (the drafts in the mod
+  "for now"); the tech tree ("not really ready"); more groups on the grouping map when the author wants them (a private
+  claude.ai page, `scripts/province_picker.py`; the groups read back with ArtifactData); the Governorate Lines ("Eventually I will get
+  around to the Governorate Lines"; then `governorates.py --apply` again) and the levies they will hook into. To look at: Rouental's 165 fief states and their names (two Vedettes), the releasables' carried-over land, the
+  Gazetteer page's old state populations (shared out in the mod, `gazetteer.rekey`), the Deco UI v0.12.5's, v0.12.4's and v0.12.3's Things to
+  check (and v0.12's: the alerts' row an assumption). Rouental's border edits of 10-18-3 (a city state in the east, cutouts for
+  Vair, Carcarelle and Grande Reliette) come with the author's new map. Settled: the desert provinces' size ("a good
+  size"), Claude's guesses for the eleven nations of 2026-10-19 ("good for now"), the Gazetteer on the download, fuel,
+  supply and convoys in the top bar, v0.9's screens, the flags at their size; (2026-10-15) the news masthead VALSORAN
+  STANDARD, its ringed globe, the event cards' keystone; the zip in `dist/`.
+
+Its Deco UI section's line of versions:
+
+- **Now v0.12.5** (2026-11-02: the occupied territories' list ends on the screen, its margin grown with the 72 px the panels' content moved: `deco_ui/CLAUDE.md`, section 6); before it v0.12.4 (2026-10-23: the diplomacy tab's spirits inside their band); before it v0.12.3 (2026-10-21, later still: the commander pickers' foot buttons whole, the load and save windows' Back and Load apart, `deco_ui/tools/make_buttons.py`; the declare war window with the battle screen's crossed swords); before it v0.12.2 (2026-10-21: the 26 pictures traced from the game's art drawn by hand, `deco_ui/tools/fragments.py`'s
+  check for broken gilt, the diplomacy focus icon inside its octagon, a row on the state panel for Rouental's
+  governorate line; `deco_ui/docs/VERSIONS.md`); before it v0.12.1 (2026-10-20, later: the insignias in the picker, the faction logos centred, the diplomacy line, the goals' ground, the state panel's icons, the division list's corner, the railway icon, the loading diamond); before that v0.12 (2026-10-20: every note the author had held, seen that day); before that v0.11.2 (2026-10-19, later: the game's icons in the Deco style in the mod, approved, `deco_ui/tools/icons_art.py`; the diplomacy portrait as the politics screen's; the loading bar's diamond; the decision plates, the production resources, the decisions' icon wells; v0.11.1 of 2026-10-19, the music player and its controller, the production lines' boxes, the trade rows, seen the same day; v0.11 of 2026-10-18, night, the top bar's findings, diplomacy like politics, the panels' pictures and the decisions tab, seen 2026-10-19; v0.10.2 to v0.10.4 seen 2026-10-18).

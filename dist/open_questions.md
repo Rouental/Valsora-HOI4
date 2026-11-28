@@ -1,4 +1,4 @@
-# Open questions (2026-11-02)
+# Open questions (2026-11-28)
 
 The author's answers of 2026-10-19 and 2026-10-20 are in the mod (the go-ahead: "go ahead with the rest of it, and all
 the other changes I had been holding back until now"): `docs/HISTORY.md`, 2026-10-20. Answered on 2026-10-21 and in the mod since: the governorates' names (29), the generic advisors (27), the Kufi
@@ -27,6 +27,9 @@ eleven Couronneterre's in name, and its spelling (36 then); Rouental's 24 cities
 | 43 | Arovannea's provinces were cut along its 78 Gazetteer rivers, and four of its 98 impassable borders now lie inside one province (their two provinces are one): two in Neukonrad, one in il-Omyn i Sarbajuq, one in Neo Ionika. Its player can mark them again on the page (published from this build); 93 are in the mod | the Gazetteer |
 | 44 | Arovannea's colour is its page's pink (244, 170, 213) since 2026-10-29, teal before: as the page says, or keep the teal? | |
 | 45 | the game's 1.19.4 files (the "War Effort" update): copy your updated install's `interface/` (and the rest you copied before) into `Rouental/HOI4-Files`, so the Deco UI's screens can be made again from them; until then error.log names the new elements they lack | your files |
+| 46 | the land strategic regions remade for today's borders, Rouental's 29 kept as they are: `dist/region_proposal/` (`before.png`, `after.png`, `report.md`: 85 of 133 unchanged, 130 keep their names, 3 new, 5 names go). Apply it, change it, or leave the regions as they are? | |
+| 47 | proposals for Rouental's placeholders (the levies, loyalty, governors, the card's actions, the estates' zones, Royal Authority, the Court, the breaking, the Prince's Settlement, the Third Estate's champion): `docs/ROUENTAL_PLACEHOLDERS.md`, its last section the choices. Nothing built until you say | |
+| 48 | pick the cloud environment **Valsora** for new sessions: they start with the packages installed and the mod built (about 5 minutes at the start) | |
 | 33 | the groups' way back: "Be prepared for the posibility of returning to how it currently is though": the map before them is kept (`work/pre_groups_1021/`, and the commit before) until you say they stay | |
 
 New to look at:

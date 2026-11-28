@@ -419,3 +419,168 @@ Where things stand; the history, date by date, is `docs/HISTORY.md` (add each da
   (`docs/SPEED_AND_SIZE.md`). Settled (2026-10-15): the news
   masthead stays VALSORAN STANDARD, its globe the ringed one, the event cards' crest the keystone; the zip stays in
   `dist/` (Decisions worth keeping, "The mod's zip").
+
+## Moved from `deco_ui/CLAUDE.md`'s status section on 2026-11-28 (word for word)
+
+**v0.12.4 (2026-10-23)** came before it: the diplomacy tab's national spirits 8 px
+lower, inside the band (`layout_panels.DIPLO`: the game sets their row level with the title). Not yet seen in game.
+
+**v0.12.3 (2026-10-21, later still)** came before it (`docs/VERSIONS.md`), from the author's screenshots of
+v0.12.2: the commander pickers' foot buttons whole (the game's `unitleaderwindow.gui` put them where the Deco UI's
+34 px buttons ran 2-3 px past the window's clipped foot) and the load and save windows' Back and Load apart (the game's
+own `ingamemenu.gui` overlaps them by 3 px), both by `make_buttons.py` (new); the declare war window's emblem the land
+battle's crossed swords (`diplo_art.SPECS`). Not yet seen in game. The author saw v0.12.2 the same day: the state
+panel's governorate line and the Army HQ cards work.
+
+**v0.12.2 (2026-10-21)** came before it (`docs/VERSIONS.md`): the 26 side panel pictures `make_panel_pictures.py`
+traced from the game's art drawn by hand (`panelpics_a_art.py` the officer corps, `panelpics_b_art.py` the faction
+screen, `panelpics_c_art.py` the rest; translate() retired: section 9's first pitfall), `fragments.py`'s check for
+broken gilt in `validate_preview.py`, the diplomacy tab's focus icon at 0.56 inside its octagon, and a row at the state
+panel's stats band's foot for Valsora's governorate line (`layout_stateview.STATE_LINE`). Not yet seen in game.
+
+**v0.12.1 (2026-10-20, later)** came before it, from the author's screenshots of v0.12: the
+faction logo centred in the top bar's ring and the faction screen's box, no line above the diplomacy portrait
+(`diplomacy_art.PLATE_TOP`), the faction goals on an opaque background (`faction_art.goals_bg`), the state panel's
+building pictures centred in their tiles and slots and the damage bar across their foot (`layout_stateview.PICTURE`,
+`SLOT`), the division list's corners cut (`GFX_valsora_deco_unit_list_bg`), the railway icon traced from the game's
+(`construction_art.rail`), the loading diamond a lozenge in a lozenge (`gen_textures.ld_diamond`), and the army
+insignias as the picker really works: it lists only what `gfx/army_icons/army_icons.txt` names and tints every frame
+not marked `color_override = no`, so the 14 tintable ones are Deco grey masks, the ten numbered shields grey masks too
+(frames 81-90), and the 14 in gilt fixed-colour copies (91-104; `make_insignia.py` writes the list). **Not yet seen in
+game.**
+
+**v0.12 (2026-10-20)** came before it (`docs/VERSIONS.md`): every note the author had held, done at once
+(made by three helpers side by side, each with a texture manifest of its own): the loading diamonds alike, the diplomacy
+leader in a gilt octagon and its tabs whole, the factory and dockyard icons everywhere (`production_icons_art.py`,
+`pf_`), the construction screen's octagons (`construction_art.py`, `cn_`), the alerts in gilt octagons to the music
+tray (`alerts_art.py`, `al_`; `layout.ALERTS_END`), the training bar (`deployment_art.py`, `dl_`), the faction goals
+(`faction_art.py`, `fg_`), the insignias and ten numbered shields (`insignia_art.py`, `ia_`, `make_insignia.py`).
+**Not yet seen in game.**
+
+**v0.11.2 (2026-10-19, later)** came before it (`docs/VERSIONS.md`): the game's icons in the Deco style in the
+mod (`icons_art.py`, `ic_`, the approved proposals of `proposals_icons.py`), the diplomacy portrait filling its arch as
+the politics screen's (`diplomacy_art.LEADER`) and the actions list's empty header hidden, the loading bar's diamond
+whole, the decision plates 1 px lower (`layout.DEC_RAISE`), the production header's resource strip under all seven
+cells, the decisions' and events' icon wells on their icons (`decisions_art.DECISION_WELL`, `EVENT_WELL`). **Not yet
+seen in game.**
+
+**v0.11.1 (2026-10-19)** came before it: the music player in the deco style
+(`music_art.py`, `mu_`; `make_music.py` for `musicplayer.gui`'s station box), the top bar's music controller a tab hanging
+from the tray under the music button that slides down out of it (`music_art.TAB`, set by `make_topbar.py`), the
+production lines and the trade rows drawn by hand (`production_art.py`, `pl_`: the automatic translation had lost the
+lines' boxes and left specks on the rows). Preview `build/preview_music.png`. **Not yet seen in game.**
+
+**v0.11 (2026-10-18, night)** came before it (`docs/VERSIONS.md` has it in full): the top bar's factory
+colours (military green, civilian orange), the decision plates 2 px taller (`layout.DEC_RAISE`), the logistics values
+and bars higher, the music button the tray's framed left end (the author's mockup); the diplomacy and intel tabs' header
+level with the flag and the names cut before the opinion box, the diplomacy tab's portrait in the politics screen's
+arch, whole (`diplomacy_art.PORTRAIT_SCALE`), its pie a donut, its wells centred on the pie and the focus icon, the
+focus button's corners (`layout_panels.DIPLO`); the side panels' own pictures in the mod but the army overview's and
+the agency's (`make_panel_pictures.py`); the decisions tab (`decisions_art.py`, `dc_`; its events box and rows in the
+light faces: `layout_panels.DECISION_FONTS`); the focus tree's filter icons centred (`layout_focus.FILTER_ICON`).
+Proposals (not in the mod): the game's icons in the Deco style (`proposals_icons.py`, `art/proposals/icons/`).
+**Not yet seen in game.**
+
+**v0.10.4 (2026-10-18, evening)** came before it: the diplomacy panel's own pictures (`diplomacy_art.py`,
+`dv_`; the author: "continuing to stylized the other screens in Deco style. One specific one is the diplomacy screen
+... redraw the pictures ... the leader portrait stylized the same way others are"): the leader's frame an arched
+opening in a chamfered gilt plate, as the leader events' and the army bar's; the flag's frame as the medallion's; the
+politics block behind the pie and the ruling party, the pie's gilt ring, the national focus button (3 frames), its
+progress frame, the national spirits band, the header strip, the country list's binding, the wells, the short window
+header. The filter strip and the opinion box stay the game's (its icons are painted into them). Preview
+`build/preview_diplomacy.png` (+ `_vanilla`). **Not yet seen in game.**
+
+**v0.10.3 (2026-10-18, later)** came before it: the decision counts on plates shaped like the medallion's
+shoulders, the corner by the seal cut off (the author: "The notification is still a dot, rather than the shape I
+specified"; their outline of 2026-10-17 was the shoulder's shape, which v0.10.1 had read as a place for the game's
+round badge): `layout.DEC_PLATE`, `DEC_CUT`, `GFX_valsora_deco_dec_count_left` / `_right`. **Not yet seen in game.**
+
+**v0.10.2 (2026-10-18)** came before it, from the user's screenshots of v0.10.1 and their mockup of the flag
+medallion: the medallion's frame stepped at the corners as the mockup draws it, the name centred on its ink (the game
+centres the last letter's tracking too: `layout.NAME_SHIFT`); the experience badges centred at the buttons' feet, the
+digits' y from the screenshot (`layout.XP_BADGE`); the factories military, naval, civilian; the faction card eleven
+flags a row; the state panel's flag clear of its corner bracket; the events without corner brackets (a bracket in a
+chamfered corner reads as a mistake: the double chamfered frame is the corner); the Release Nation window's text above
+its checkboxes (`make_popups.py`, `popupwindow.gui`, the generators' first change to it); the state panel's resistance
+and compliance in two rows in the claims band, their bars gilt wells (`layout_stateview.RES_*`, 'sv_res_*'). **Not yet seen in game.**
+
+**v0.10.1 (2026-10-17, later)** came before it, from the user's look at v0.10 in game (screenshots, section
+10): the loading pictures out of the mod again, kept for later (the loading screen draws the game's own; section 6,
+Main menu), and the loading bar and tip, the battle plan bar and its pop-ups without corner brackets; game setup one
+card wider for "Other countries", its details on one line, the ideology wheel as on the politics screen
+(`make_setup.py`, the first `.gui` of v0.10's screens); the battle plan's glyphs centred by their ink; the top bar's
+logistics in an 11 px value font; the decisions' count badges in the plate's shoulders beside the seal; the division
+designer's combat width ring and the commanders' skill diamond centred on where the game draws them (measured on the
+screenshots: the game rounds a centred line's start up, which the previews now do too); the fleet panel's ship types,
+admiral's name and home base in fonts that fit (`make_mapviews.TEXTS`); the news story in `body_13` so it ends above
+the page's rule, and the country and leader events' text boxes two lines taller. **Not yet seen in game.**
+
+**v0.10 (2026-10-17)** came before it, from the user's "Please start applying the proposed changes to all the
+UI screens" (`docs/SCREEN_INVENTORY.md` had suggested eight): pictures at the game's paths, sizes and frame counts, the
+game's layouts kept (no `.gui` changed). The four loading screens from Valsora's map (`make_loading.py`, the proposal of
+v0.9) with a gilt loading bar and tip; the scroll bars and sliders; the selected armies', fleets' and operatives'
+badges; the battle plan toolbar; the land and naval battles; the diplomatic action windows, an emblem per action; game
+setup; the window frames and popup headers the core skin had missed; the settings, the trade offer and other windows
+seen now and then. Each screen is an art module (`*_art.py`, section 4) with a preview beside the game's. **Seen in
+game** (2026-10-17): the user liked the logistics in the main bar and the commanders' card; what they found is v0.10.1.
+
+**v0.9.1 (2026-10-16, later)** came before it, from the user's screenshots and `error.log` of v0.9 (section 10,
+the README): the map's names back (the map font's texture had grown to 2048 x 2048 with the Vietnamese letters, past
+what the game loads: section 6), dark ink in the typewriter fonts on the designers' ivory sheet (the game's `_inverted`
+fonts are dark, not white), the doctrine tabs at the header's x (`format = "UPPER_LEFT"`, assumed), the faction
+screen's long names whole, the LEADER tag centred, two rows of member flags (16), the seal's two badges equidistant;
+and in the top bar, fuel, supply and convoys moved up into the strip as its last cell (the tray under it is gone, so
+the alerts run on to the right-hand tray), the right-hand tray's edge 12 px clear of the music button, and the
+production alert a gilt ring over its crown (it was a halo behind it that showed only in the gaps: the user's "odd
+green bar"). **Not yet seen in game.** The user saw v0.9 in game (2026-10-16): the research and doctrine screens
+"mostly look good", the faction flags "look amazing".
+
+**v0.9 (2026-10-16, the night)**, before it, from the user's overnight list ("do 1 (though be prepared to
+possibly revert it,) 2, 3 ..."): the research trees and the doctrine screen under the focus tree's notched header
+(`make_research.py`), the four designers' and the commander pickers' pictures redrawn (`designer_art.py`), the faction's
+members' flags on the politics screen, the hot-join window below the medallion, and a check that fails the build when
+a game window at the top left would sit under the medallion (`medallion_check.py`). The restyled screens are one commit
+of their own (`8dece16` in the Valsora repository), so they can be reverted alone. **Not yet seen in game.** What the
+mockups have that the game doesn't let us build (section 12): the focus in progress in the focus tree's header, a
+progress bar under a focus, a one-spirit card with its modifiers.
+
+**v0.8.4 (2026-10-16)**, before it: the user's screenshots and `error.log` of v0.8.3 (section 10, the
+README): the focus tree's title in its header (the game's own title; the scripted one sat in the tree's canvas), opaque
+headers, deco fold arrows and count badges, the large tabs 4 px in from each side, the empty card's plus on the chest,
+and the game's font bases; then, from the user's later messages, Vietnamese letters in every font (Plaija's names),
+the small cut for any name that needs two lines under the flag, and the navy view below the medallion. The user has seen v0.8.3 in game (2026-10-16): the army bar "looks good". **v0.8.4 is not
+yet seen.** **(in game)** so far: the main menu (its background, links and button row), the top bar (the right end
+too, since v0.4.5), the politics screen (v0.4.7, v0.4.8), the side panels' notch and opening (v0.5, v0.5.1), the
+events and the news page (v0.8.1), the army bar and the focus tree (v0.8.3).
+
+The history, version by version, with what the user saw in game and what it taught, is `docs/HISTORY.md`; the
+lessons that still hold are in section 6 (engine facts) and section 9 (pitfalls).
+
+| Area | State |
+|---|---|
+| Core skin (window frames, tooltips, standard buttons, panel background, map font) | Done. Vanilla textures are replaced at their vanilla paths and sizes. |
+| Icons (`tools/icons.py`) | The mockup's 24 px gilt line icons, with modern subjects for army, deployment, air and convoys. Sheet: `build/icon_sheet.png`. |
+| Top bar (`interface/topbar.gui`) | Re-laid to the mockup. v0.4: **decisions** is the seal under the flag; **faction** moved into the crown row (first slot). v0.9.1: fuel, supply and convoys are the strip's last cell (three rows: icon, value, ratio bar), no tray under the strip; the crowns 4 px apart, the labels in `valsora_deco_label_tb` (tracked 1 px less) to make the room; the production alert a ring over its crown. v0.10.1: the logistics values in `valsora_deco_value_11` (the author: "maybe shrink the text on it just a little so it fits better"); the decisions' count badges in the medallion's shoulders either side of the seal (`layout.DEC_BADGES`; the plate's second step 4 px lower, `MED_STEPS`, to hold them). |
+| Alerts row (`interface/alerts.gui`) | v0.3: moved below the band, under the menu buttons. v0.9.1: it runs on to the right-hand tray (26 a row). |
+| Politics screen (`interface/countrypoliticsview.gui`) | v0.4: the Government mockup's layout (no Court panel), with scripted GUIs for what the game's screen lacks. v0.4.8: flush under the top bar, notched round the medallion; no description or law cards; sub-ideology; spirits beside popularity. |
+| Other side panels (16: army, construction, decisions, deployment, diplomacy, intelligence, logistics, occupation, officer corps, production, research, trade, faction, faction setup, faction pings, market) | v0.5 (`make_panels.py`): flush under the top bar with the notch, deco header (gilt title right of the notch, close diamond, header buttons, rule), the politics body tile, content moved below the seal; the windows that open beside them flush too. Their insides keep the game's layout; shared pieces (tabs, sort buttons, headers, checkboxes, close, `tiled_bg`) are re-skinned. |
+| State / province panel (`interface/countrystateview.gui`) | v0.4: the mockup's arrangement for the state part (flag + name header, stats row, slots, buildings); the province part keeps the game's positions. |
+| Focus tree (`interface/nationalfocusview.gui`, `.gfx`) | v0.6 (the FocusTree mockup): flush under the band with the notch; header with the scripted title and subtitle, chips, search, zoom, close; scale-pattern canvas in a gilt frame; medallion + plate per focus state (unavailable, available, in progress, completed); halo, search glow, links, exclusive marks, continuous focus marks, legend. Focus icons untouched. |
+| Superevent (Valsora's `valsora_superevent.gui`) | v0.6: drawn by the Valsora mod (`scripts/superevents_deco.py`) from the Superevent board when `DECO_UI` is on: a veil over the map, gilt frame, crest, title strip, framed picture with corner fans, quote, button, now-playing tab. |
+| Main menu (`interface/frontendmainview.gui` + background) | v0.3; v0.4.5 fixed the invisible button row (a quoted `Orientation`). Background and social links **(in game)**. |
+| Army bar (bottom: `leadergroups.gui`) | v0.7: textures at the game's paths and sizes (`gen_textures.py`, `lg_*`; numbers in `layout_armybar.py`): arched gilt frames over the portraits (jade when selected; an army group's with gilt fans), the plate behind a run of cards, play/stop chips, the battle plan's chevrons, the empty card; `make_leadergroups.py` moves the division counts onto the plaques (centred, `valsora_deco_value_17`); v0.8: the play / stop row on the card's centre line. Preview `build/preview_armybar.png`. |
+| Map modes and minimap (bottom right: `mapmodes_interface.gui`, `minimap.gui`) | v0.5: textures only (layouts are the game's and Valsora's): lacquer column, line-icon medallions for land/air/naval/intel, the game's small icons and toggles recoloured in gilt, deco handle and ping buttons; the minimap's picture and frame in gilt by the Valsora mod (`scripts/minimap.py`, deco style). |
+| Events (`eventwindow.gui`) | v0.7: the report and newspaper textures replaced at the game's paths (`ev_*`): lacquer card with a crest, gilt rails and a picture frame; a WORLD NEWS broadsheet; options as gilt-rimmed plates; `make_events.py` sets the mod's fonts (titles `title_18`, text and options `body_15`). v0.8: the options centred in the room beside the picture (`layout_events.py`), a Valsoran globe on the masthead. v0.8.1: the masthead VALSORAN (globe) STANDARD, the news page centred. v0.8.2: the card's crest a keystone (`crests.py`), options in `option_14` (three lines to a plate), the globe lit. v0.10.1: the news story in `body_13` (`layout_events.NEWS_TEXT_FONT`), ending above the page's rule (`NEWS_STORY_END`); the country and leader events' text boxes 16 and 24 lines. Preview `build/preview_events.png` (a country, a news and a leader event), `preview_events_news_before_after.png`. |
+| Research trees, doctrine screen (`countrytechtreeview.gui`, `doctrines/doctrines_view.gui`) | v0.9 (`make_research.py`): flush under the band at the focus tree's x, the focus tree's notched header picture (`GFX_valsora_deco_nf_header`), a gilt title right of the notch, the game's folder tabs in the header hanging over the tree as the game's do, the close diamond; the trees, their pictures and every technology and doctrine are the game's. The research trees' file is Valsora's (2036's year labels): the Valsora build makes it again from its own copy (`scripts/deco_ui.py` REPLACES), as the politics screen. Preview `build/preview_research.png`, `preview_doctrines.png`. |
+| Designers, commander pickers | v0.9 (`designer_art.py`, through `gen_textures.py`): the four designers' popup pictures (division, tank, plane, ship) and the commander and advisor pickers' window and cards (army, navy, captured) redrawn at the game's paths and sizes, their panels where the game's are (measured from its pictures): lacquer plates, recessed panels, an ivory ruled sheet under the statistics (dark text), parchment cards with a lacquer portrait well. Textures only. v0.10.1: the combat width's ring centred on the number (`designer_art.COMBAT_WIDTH`), the cards' skill on a dark diamond in a gilt rim centred on it (`skill_diamond`; the white number had stood on the tan). Preview `build/preview_designers.png` (+ `_zoom`). |
+| Fonts | The mod's own (`gen_fonts.py`) on its own screens; v0.8: the game's 28 fonts redrawn in the deco faces at their paths (`game_fonts.py`), for everything else. Preview `build/preview_game_fonts.png` (needs the game's font textures: section 7). |
+| Loading screens (`load_screen.gui`) | v0.10: four pictures from Valsora's map (`make_loading.py`, by hand), listed after the menu's; the loading bar, tip and progress bar in gilt (`ld_`). v0.10.1: the pictures out again (the loading screen draws the game's own, not our list: section 6), kept for later; the bar and tip without corner brackets. Preview `build/preview_loading.png`. |
+| Scroll bars and sliders (`core.gui`) | v0.10: arrows, a diamond thumb, tracks, backdrops and the value slider (`sc_`); the settings' sliders (`popup_art.py`). |
+| Selected armies, fleets, operatives, air wings (`unitview.gui`, `naviesview.gui`, `operativeleader.gui`, `airselectionview.gui`) | v0.8.2: moved below the medallion (`make_mapviews.py`); v0.10: their badges, plaques, frames and buttons redrawn (`mapview_art.py`, `mv_`); v0.10.1: the fleet panel's ship type and admiral's name in `Main_14_bold` (the name in two lines inside its frame), the home base in `hoi_16mbs` (`make_mapviews.TEXTS`). Previews `build/preview_mapviews.png`, `preview_navy.png`. |
+| Battle plan toolbar (`battleplantools.gui`) | v0.10 (`battleplan_art.py`, `bp_`): the bar's wells, the pop-ups with legs to their button, the order and setting buttons with the game's glyphs in gilt. v0.10.1: no corner brackets (they stuck out past the chamfers), every glyph centred in its well by its own ink (`battleplan_art.centred`), a setting's lit frame its plate alone. Preview `build/preview_battleplan.png`. |
+| Land and naval battles (`landcombat.gui`, `navalcombat.gui`) | v0.10 (`combat_art.py`, `cb_`): the battle window, frames, bars, cards, the tactics list; the naval battle's picture with an ivory plotting sheet. Previews `build/preview_landcombat.png`, `preview_navalcombat.png`. |
+| Diplomacy panel's own pictures (`countrydiplomacyview.gui`) | v0.10.4 (`diplomacy_art.py`, `dv_`): the leader's arched frame, the flag's frame, the politics block and the pie's ring (`pol_piechart_overlay`, also the game's elsewhere), the national focus button and its progress frame, the spirits band, the header strip, the list binding, the unity well, the 203 px text well, the short window header. The filter strip and the opinion box stay the game's (icons painted in). Preview `build/preview_diplomacy.png`. |
+| Diplomatic action windows (`countrydiplomacyview.gui`, `factions/faction_popup.gui`, `operative.gui`) | v0.10 (`diplo_art.py`, `dp_`): 22 pictures and their pieces, a header with a gilt line emblem per action at both ends. Preview `build/preview_diplo.png`. |
+| Game setup (`frontendgamesetupview.gui`) | v0.10 (`setup_art.py`, `gs_`): the country selection, the start's window, the details panel, the cards, the difficulty and Start buttons, the map screen's bars. v0.10.1 (`make_setup.py`, the first `.gui` of v0.10's screens): the country selection 150 px wider for a ninth card, the details' emblem, wheel and spirits spaced on one line and the wheel in the politics screen's style. Preview `build/preview_setup.png`. |
+| Popups and windows of one picture (`popupwindow.gui`, `worldtensionwindowpopup.gui`, `tutorialscreen.gui`, `settings.gui`, the trade offer, the variant designer, the agency, insignia, air missions, the naval region) | v0.10 (`window_art.py`, `wf_`; `popup_art.py`, `pp_`): frames with a header band and title plate, roundels, footer plates; the popups' header strips and the war medallion. Previews `build/preview_windows.png`, `preview_popups.png`. |
+| Everything else (the panels' own pictures ...) | The core skin. Proposals for the panels' pictures (not in the mod) in `art/proposals/`; what is left is in `docs/SCREEN_INVENTORY.md`. |
